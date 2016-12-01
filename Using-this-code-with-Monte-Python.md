@@ -1,4 +1,4 @@
-To use this code with Monte Python, first go to your MontePython/montepython directory. 
+To use this code with Monte Python, first go to your `montepython/likelihoods` directory. 
 
 ```
 cd /u/zequnl/Documents/montepython_public/montepython/likelihoods

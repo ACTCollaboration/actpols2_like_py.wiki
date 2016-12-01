@@ -15,7 +15,7 @@ data.experiments=['actpols2_like_py']
 
 ... OTHER CONFIGURATION ...
 
-# Nuisance parameter list, same call, except the name does not have to be a class name
+# Nuisance parameter list
 data.parameters['yp']         = [0.97,    0.9, 1.0,   0.015, 1,  'nuisance'] 
 
 ```

@@ -8,6 +8,11 @@ Then clone this repository in there. Make sure not to change the folder's name.
 ```
 git clone https://github.com/xzackli/actpols2_like_py.git
 ```
+Make sure to edit the `actpols2_like_py.data` file to reflect where your ACTPol data is.
+```
+actpols2_like_py.actdata = '/u/zequnl/Installs/MontePython/montepython/likelihoods/actpol_purepy/data/'
+```
+
 You're basically done! Now when you use a MontePython parameter file, you can write something like
 
 ```

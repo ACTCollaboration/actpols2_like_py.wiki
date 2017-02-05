@@ -6,7 +6,7 @@ cd /u/zequnl/Documents/montepython_public/montepython/likelihoods
 
 Then clone this repository in there. Make sure not to change the folder's name.
 ```
-git clone https://github.com/xzackli/actpols2_like_py.git
+git clone https://github.com/ACTCollaboration/actpols2_like_py.git
 ```
 Make sure to edit the `actpols2_like_py.data` file to reflect where your ACTPol data is. The relevant line is
 ```
